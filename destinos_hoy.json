@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2027-01-01T12:14:07.122985+00:00",
+  "actualizado_utc": "2027-01-02T11:07:50.488562+00:00",
   "origen": "MAD",
   "destinos": [
     {
@@ -44,23 +44,11 @@
       "origen": "MAD",
       "precio_vuelo_eur": 39,
       "coste_escapada_3n_eur": 264,
-      "fecha_salida": "2027-02-27",
-      "fecha_regreso": "2027-03-01",
-      "foto": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVJGYgm2p3tZ7Wqsm8Jrw6hnHiwvT9Ymhm4G0RcePvYqwWrjWCxW1CFko2Hv-oqa1-Mv-9UOFVRS3_FVx176rDUHgKRo_m3LYsmbyPIQ",
-      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDTUFEGhUSCjIwMjctMDMtMDFyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43",
-      "puntuacion_chollo": 65.6
-    },
-    {
-      "destino": "Lisboa",
-      "pais": "Portugal",
-      "origen": "MAD",
-      "precio_vuelo_eur": 40,
-      "coste_escapada_3n_eur": 265,
-      "fecha_salida": "2027-02-18",
+      "fecha_salida": "2027-02-20",
       "fecha_regreso": "2027-02-22",
-      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-3njUkXEYdomku6zLNILg9DH5_v50zXJVvsDvf22pr60vFZIn0TCKhcPTkmQwQdLQSgml-e83PrkO4Rc-iTqJyxAbTLD2WkDu8zg4w",
-      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTE4agcIARIDTUFEGhUSCjIwMjctMDItMjJyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi",
-      "puntuacion_chollo": 65.2
+      "foto": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVJGYgm2p3tZ7Wqsm8Jrw6hnHiwvT9Ymhm4G0RcePvYqwWrjWCxW1CFko2Hv-oqa1-Mv-9UOFVRS3_FVx176rDUHgKRo_m3LYsmbyPIQ",
+      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTIwagcIARIDTUFEGhUSCjIwMjctMDItMjJyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43",
+      "puntuacion_chollo": 65.6
     },
     {
       "destino": "Londres",
@@ -72,6 +60,18 @@
       "fecha_regreso": "2027-03-01",
       "foto": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9ojtKjiILCNbB-EEQloSQgf0ztJmvJqCEPJG2ZaV1mRpcm-IyFCJ6KiunnAuYyD0ah668bgM7zlmgzUjsRcEvefiOP-egq-zdFPy-eQ",
       "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDTUFEGhUSCjIwMjctMDMtMDFyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs",
+      "puntuacion_chollo": 64.7
+    },
+    {
+      "destino": "Lisboa",
+      "pais": "Portugal",
+      "origen": "MAD",
+      "precio_vuelo_eur": 41,
+      "coste_escapada_3n_eur": 266,
+      "fecha_salida": "2027-02-18",
+      "fecha_regreso": "2027-02-22",
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi-3njUkXEYdomku6zLNILg9DH5_v50zXJVvsDvf22pr60vFZIn0TCKhcPTkmQwQdLQSgml-e83PrkO4Rc-iTqJyxAbTLD2WkDu8zg4w",
+      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTE4agcIARIDTUFEGhUSCjIwMjctMDItMjJyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi",
       "puntuacion_chollo": 64.7
     },
     {
@@ -102,13 +102,13 @@
       "destino": "Roma",
       "pais": "Italia",
       "origen": "MAD",
-      "precio_vuelo_eur": 52,
-      "coste_escapada_3n_eur": 277,
-      "fecha_salida": "2027-04-08",
-      "fecha_regreso": "2027-04-12",
+      "precio_vuelo_eur": 51,
+      "coste_escapada_3n_eur": 276,
+      "fecha_salida": "2027-01-23",
+      "fecha_regreso": "2027-01-25",
       "foto": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbPDHRJ1mpe3Ciqhm0quXXrKsDcz2TFBAJZrdC9aINdpgSwAxbdlGVr0n7KCOhIkfKc3kK3BTeeb-muzbqKNxrwqugqC0U0Rh7IhLxyg",
-      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTA4agcIARIDTUFEGhUSCjIwMjctMDQtMTJyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy",
-      "puntuacion_chollo": 60.0
+      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTIzagcIARIDTUFEGhUSCjIwMjctMDEtMjVyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy",
+      "puntuacion_chollo": 60.4
     },
     {
       "destino": "Granada",
@@ -126,25 +126,25 @@
       "destino": "Dublín",
       "pais": "Irlanda",
       "origen": "MAD",
-      "precio_vuelo_eur": 56,
-      "coste_escapada_3n_eur": 281,
+      "precio_vuelo_eur": 53,
+      "coste_escapada_3n_eur": 278,
       "fecha_salida": "2027-02-27",
       "fecha_regreso": "2027-03-01",
       "foto": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv0MeqLYIcCBFKHWTvpIP3eYABuDWIZkpzBtCaWoA2_oa7Xd6SBHzrHPtk9sNrihH6Wxq3pVHcgeLd0Spy_rQhTt-d1MsjteMLdbm82A",
       "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDTUFEGhUSCjIwMjctMDMtMDFyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2Z0",
-      "puntuacion_chollo": 58.2
+      "puntuacion_chollo": 59.5
     },
     {
-      "destino": "Condado de Kerry",
-      "pais": "Irlanda",
+      "destino": "Varsovia",
+      "pais": "Polonia",
       "origen": "MAD",
-      "precio_vuelo_eur": 56,
-      "coste_escapada_3n_eur": 281,
-      "fecha_salida": "2027-02-27",
-      "fecha_regreso": "2027-03-01",
-      "foto": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsX5QLf9E19lkjHuYIldkp7vDf7xogTv6RORiN8QfHs738hr6KkaPCJHzA3uMud4DgRHdHWuiUWz0IvmAj96FL4XGWt7XSch2qIpprGg",
-      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDTUFEGhUSCjIwMjctMDMtMDFyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3c2",
-      "puntuacion_chollo": 58.2
+      "precio_vuelo_eur": 55,
+      "coste_escapada_3n_eur": 280,
+      "fecha_salida": "2027-03-12",
+      "fecha_regreso": "2027-03-14",
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMByFzTq7tTX3ScNBTx6O4X_PEDPacDz2SAZs4pGyfVxPLCGgjurQQoxYNIooC3iyp5jGzWHRQ-gTKuWtrJo56eNzXqTtu1T3T93zDhQ",
+      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAzLTEyagcIARIDTUFEGhUSCjIwMjctMDMtMTRyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4MW1f",
+      "puntuacion_chollo": 58.7
     },
     {
       "destino": "Burdeos",
@@ -159,18 +159,6 @@
       "puntuacion_chollo": 57.4
     },
     {
-      "destino": "Varsovia",
-      "pais": "Polonia",
-      "origen": "MAD",
-      "precio_vuelo_eur": 59,
-      "coste_escapada_3n_eur": 284,
-      "fecha_salida": "2027-02-27",
-      "fecha_regreso": "2027-03-01",
-      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMByFzTq7tTX3ScNBTx6O4X_PEDPacDz2SAZs4pGyfVxPLCGgjurQQoxYNIooC3iyp5jGzWHRQ-gTKuWtrJo56eNzXqTtu1T3T93zDhQ",
-      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDTUFEGhUSCjIwMjctMDMtMDFyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4MW1f",
-      "puntuacion_chollo": 56.9
-    },
-    {
       "destino": "Barcelona",
       "pais": "España",
       "origen": "MAD",
@@ -181,6 +169,18 @@
       "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR2Zry5fT8CDZ7BzRos141fuxjtJEVf2oicTxcSGYPDETRNheDbbishAau7MbwyXyFJkgxtES2fk7TbwQ8aVuTGSxWLprnqK9yCfu0_g",
       "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDTUFEGhUSCjIwMjctMDQtMjZyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy",
       "puntuacion_chollo": 56.5
+    },
+    {
+      "destino": "Venecia",
+      "pais": "Italia",
+      "origen": "MAD",
+      "precio_vuelo_eur": 61,
+      "coste_escapada_3n_eur": 286,
+      "fecha_salida": "2027-02-06",
+      "fecha_regreso": "2027-02-08",
+      "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXybzmSZQ2U8gyRpB-ICGxEpXs7OMkl6hUVhBzpsnZAcAQ1PFDaxtZoTh0WRmQJpK5j64a_FNmZ0HLYx3hkToP1KZEM6gynSyFLAJEKw",
+      "enlace": "https://www.google.com/travel/explore?hl=es&gl=es&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTA2agcIARIDTUFEGhUSCjIwMjctMDItMDhyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3X3Bm",
+      "puntuacion_chollo": 56.1
     }
   ]
 }
